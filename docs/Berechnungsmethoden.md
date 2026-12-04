@@ -1,6 +1,6 @@
 # Berechnungsmethoden
 
-Dieses Dokument beschreibt die physikalischen Grundlagen, Formeln und Annahmen der beiden Rechner im Amateur Radio Tower Designer.
+Dieses Dokument beschreibt die physikalischen Grundlagen, Formeln und Annahmen der Rechner im Amateur Radio Tower Designer: Abspanngeometrie, Windlast, Belastungsberechnung und Spider-Beam-Mast-Konfigurator.
 
 ---
 

@@ -6,6 +6,8 @@ Das Tool berechnet zunächst die **Abspanngeometrie**: Drahtlängen, Winkel und 
 
 Der entscheidende Schritt: Beide Rechner sind verknüpft. Aus der Windlast und der Abspanngeometrie berechnet das Tool direkt die **Drahtspannung je Ebene** — in Newton und Kilogramm-Kraft, auf Basis der Momentenmethode (Kippmoment ÷ Hebelarm). So sieht man auf einen Blick, welche Abspannebene am stärksten belastet wird und ob die geplanten Drähte dafür ausgelegt sein müssen.
 
+Für Besitzer eines **Spiderbeam-Teleskopmasts** zeigt der **Mast-Konfigurator**, welche Segmente bei der gewünschten Höhe ausgezogen sind und auf welcher Höhe die Abspannpunkte liegen — und überträgt diese Werte auf Knopfdruck in den Abspann-Rechner.
+
 Das Ergebnis ist kein Statikgutachten, sondern eine fundierte **Planungsgrundlage**: schnell, nachvollziehbar, kostenlos — direkt im Browser, ohne Installation.
 
 Alle Eingaben und Ergebnisse lassen sich als kompakter **1-Seiten-Bericht** exportieren — druckbar (→ PDF via Browser) oder als standalone HTML-Datei. Das Interface ist vollständig **mobilgeräte-tauglich**: auf kleinen Screens ersetzt ein Hamburger-Menü die feste Seitenleiste.
@@ -15,7 +17,7 @@ Alle Eingaben und Ergebnisse lassen sich als kompakter **1-Seiten-Bericht** expo
 ## Dokumentation
 
 - [Benutzerhandbuch (DE)](docs/Benutzerhandbuch.md) — Schritt-für-Schritt-Anleitung für Einsteiger, inkl. Erklärungen zu Windwerten, Böenfaktor und cw-Wert
-- [Berechnungsmethoden (DE)](docs/Berechnungsmethoden.md) — Formeln, Annahmen und physikalisches Modell beider Rechner
+- [Berechnungsmethoden (DE)](docs/Berechnungsmethoden.md) — Formeln, Annahmen und physikalisches Modell aller Rechner
 
 ---
 
@@ -64,6 +66,25 @@ Calculates wind forces and bending moments for telescoping conical masts with mo
 - Bending moments at mast base for mast, antenna, and total (Nm)
 
 SVG side-view diagram with force arrows at centroid heights included.
+
+### Spider Beam Mast Designer
+
+Configures a Spiderbeam telescoping fiberglass mast for a desired height and shows where the guy wire attachment points end up.
+
+**Inputs:**
+
+- Mast type (currently Spiderbeam 14m HD: 14 segments × 1 m, guy points on segments 10, 12, 14)
+- Desired mast height (1–14 m)
+- Guy wire levels to use (toggle per attachment point)
+
+**Outputs:**
+
+- Segments extended vs. remaining in the base tube
+- Height of each guy wire attachment point (or "not available" if its segment stays retracted)
+
+**Transfer to Guy Wire Calculator:** One click sends the mast height and the heights of the active guy levels to the Guy Wire Calculator (anchor radius and wire count there are kept). A confirmation dialog asks before overwriting the current values.
+
+SVG side-view diagram of the extended mast with attachment points included.
 
 ---
 
